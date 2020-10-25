@@ -24,7 +24,7 @@ Click "Create" to finalize the marker and create the task.
 
 ![image](https://user-images.githubusercontent.com/27663662/97102677-a5d90e00-16fb-11eb-9d4c-e28f70838b9c.png)
 
-Once you have mined the White Iron Chunks in the game, you can mark the task as done.
+After playing the game and mining those White Iron Chunks, you can mark the task as done.
 
 ![image](https://user-images.githubusercontent.com/27663662/97102711-e59ff580-16fb-11eb-9951-ccf4b8a549b0.png)
 
