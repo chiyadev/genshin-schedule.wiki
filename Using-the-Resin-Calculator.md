@@ -1,4 +1,4 @@
-Resin calculator allows you to track your resins over time and estimate when it will recharge, without having to log in to the game.
+**Resin Calculator** allows you to track your resins over time and estimate when it will recharge, without having to log in to the game.
 
 Initially, the calculator looks like this.
 
