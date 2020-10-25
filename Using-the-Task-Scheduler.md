@@ -12,9 +12,11 @@ This marker is placed in East Wolvendom where there is an abundance of Iron Chun
 
 ![image](https://user-images.githubusercontent.com/27663662/97102514-3ca4cb00-16fa-11eb-9435-052e87543c54.png)
 
+Pick the icon for White Iron Chunk.
+
 ![image](https://user-images.githubusercontent.com/27663662/97102637-3ebb5980-16fb-11eb-8446-f66f6ad90fdb.png)
 
-Pick the icon for White Iron Chunk. Change the respawn rate to 2 days (for certain resources like ores and flowers with a confirmed respawn rate, this will be done automatically.) You can optionally add a description to the task.
+Change the respawn rate to 2 days (for certain resources like ores and flowers with a confirmed respawn rate, this will be done automatically.) You can optionally add a description to the task.
 
 ![image](https://user-images.githubusercontent.com/27663662/97102669-880ba900-16fb-11eb-956f-afb334bf90b5.png)
 
