@@ -8,7 +8,7 @@ To change this, click Customize at the top of the page.
 
 ![image](https://user-images.githubusercontent.com/27663662/97102263-26960b00-16f8-11eb-82bc-b4b792b986a4.png)
 
-This will reveal a list of characters, weapons and artifacts. Assuming you need to farm the talent materials for Barbara, type "barbara" in the search input.
+This will reveal a list of characters, weapons and artifacts. Assuming you need to farm the talent materials for **Barbara**, type "barbara" in the search.
 
 ![image](https://user-images.githubusercontent.com/27663662/97102170-7922f780-16f7-11eb-91cd-098cc2786e4f.png)
 
