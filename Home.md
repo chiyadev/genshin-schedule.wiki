@@ -1,6 +1,6 @@
 Welcome to the Genshin Schedule wiki!
 
-This wiki contains basic tutorials for:
+This wiki contains basic step-by-step tutorials for using:
 
 - [Server Clock](https://github.com/chiyadev/genshin-schedule/wiki/Using-the-Server-Clock)
 - [Resin Calculator](https://github.com/chiyadev/genshin-schedule/wiki/Using-the-Resin-Calculator)
