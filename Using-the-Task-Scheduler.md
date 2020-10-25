@@ -4,11 +4,11 @@ Initially, the scheduler will be empty. As this is not a typical "Interactive Wo
 
 ![image](https://user-images.githubusercontent.com/27663662/97102358-cfdd0100-16f8-11eb-83d2-4c6355e7a283.png)
 
-Instead, you can place your own markers that represent a "task" by clicking on the map.
+Instead, you can place your own markers that represent a task by clicking anywhere on the map.
 
 ![image](https://user-images.githubusercontent.com/27663662/97102476-f7809900-16f9-11eb-97b5-287e9652915e.png)
 
-This marker is placed in East Wolvendom where there is an abundance of Iron Chunks and a few White Iron Chunks. Marker icons can be changed by clicking on the icon.
+This marker is placed in East Wolvendom where there are a few White Iron Chunks. Marker icons can be changed by clicking on the icon.
 
 ![image](https://user-images.githubusercontent.com/27663662/97102514-3ca4cb00-16fa-11eb-9435-052e87543c54.png)
 
@@ -24,7 +24,7 @@ Click "Create" to finalize the marker and create the task.
 
 ![image](https://user-images.githubusercontent.com/27663662/97102677-a5d90e00-16fb-11eb-9d4c-e28f70838b9c.png)
 
-After playing the game and mining those White Iron Chunks, you can mark the task as done. The task will disappear from the list.
+After playing the game and having mined those White Iron Chunks, you can mark the task as done. The task will then disappear from the list.
 
 ![image](https://user-images.githubusercontent.com/27663662/97102711-e59ff580-16fb-11eb-9951-ccf4b8a549b0.png)
 
