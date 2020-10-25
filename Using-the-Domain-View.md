@@ -1,4 +1,4 @@
-**Domain View** shows which domains can be cleared for the day for character talent materials, weapon ascension materials and artifacts. It is useful for determining which domains to farm at a glance without cycling through your characters, weapons and artifacts.
+**Domain View** shows which domains can be cleared for the day for talent level-up materials, weapon ascension materials and artifacts. It is useful for determining which domains to farm at a glance without cycling through your characters, weapons and artifacts.
 
 Initially, it looks like this.
 
