@@ -8,7 +8,7 @@ You can click on the text "120" which will reveal an input to change resin amoun
 
 ![image](https://user-images.githubusercontent.com/27663662/97102053-59d79a80-16f6-11eb-9e14-9e0decbd945e.png)
 
-The calculator will display how much resin will be available after certain numbers of hours.
+The calculator will extrapolate and estimate how much resin will be available after certain numbers of hours.
 
 ![image](https://user-images.githubusercontent.com/27663662/97102061-6bb93d80-16f6-11eb-8f52-7f71c053094c.png)
 
