@@ -1,4 +1,4 @@
-Task Scheduler tracks open world resources and indicates when they can be collected again. This is useful for farming materials efficiently and in a timely manner, because you can avoid visiting places for resources that have not respawned yet (every open world resource in Genshin have their own respawn timer and varying respawn rate.)
+**Task Scheduler** tracks open world resources and indicates when they can be collected again. This is useful for farming materials efficiently and in a timely manner, because you can avoid visiting places for resources that have not respawned yet (every open world resource in Genshin have their own respawn timer and varying respawn rate.)
 
 Initially, the scheduler will be empty. As this is not a typical "Interactive World Map", the map will not display things like teleports, chests, oculi etc.
 
