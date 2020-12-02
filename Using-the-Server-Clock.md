@@ -5,6 +5,7 @@ Genshin server timezones:
 - America - `GMT-5`
 - Europe - `GMT+1`
 - Asia - `GMT+8`
+- TW, HK, MO - `GMT+8`
 
 The clock looks like this.
 
