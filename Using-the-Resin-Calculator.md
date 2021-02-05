@@ -15,3 +15,7 @@ The calculator will extrapolate and estimate how much resin will be available af
 Later if you open the website again, e.g. 8 hours, the calculator will have updated the resin count.
 
 ![image](https://user-images.githubusercontent.com/27663662/107100263-ea7e5480-6867-11eb-86d2-acd5391f19e8.png)
+
+You can also change resin estimation mode between "time" and "resin amount" by clicking on the resin icon.
+
+![image](https://user-images.githubusercontent.com/27663662/107100331-25808800-6868-11eb-97ea-132f9cc1f209.png)
