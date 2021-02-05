@@ -2,34 +2,50 @@
 
 Initially, the scheduler will be empty. As this is not a typical "Interactive World Map", the map will not display things like teleports, chests, oculi etc.
 
-![image](https://user-images.githubusercontent.com/27663662/97102358-cfdd0100-16f8-11eb-83d2-4c6355e7a283.png)
+![image](https://user-images.githubusercontent.com/27663662/107100490-9cb61c00-6868-11eb-9a07-1f1bcf0746ae.png)
 
 Instead, you can place your own markers that represent a task by clicking anywhere on the map.
 
-![image](https://user-images.githubusercontent.com/27663662/97102476-f7809900-16f9-11eb-97b5-287e9652915e.png)
+![image](https://user-images.githubusercontent.com/27663662/107100508-b3f50980-6868-11eb-99c3-0d5b3e1b96fd.png)
 
 This marker is placed in East Wolvendom where there are a few White Iron Chunks. Marker icons can be changed by clicking on the icon.
 
-![image](https://user-images.githubusercontent.com/27663662/97102514-3ca4cb00-16fa-11eb-9435-052e87543c54.png)
+![image](https://user-images.githubusercontent.com/27663662/107100532-ca02ca00-6868-11eb-8a50-1268786fcf6f.png)
 
 Pick the icon for White Iron Chunk.
 
-![image](https://user-images.githubusercontent.com/27663662/97102637-3ebb5980-16fb-11eb-8446-f66f6ad90fdb.png)
+![image](https://user-images.githubusercontent.com/27663662/107100564-e4d53e80-6868-11eb-9ebe-547ece4ff5a7.png)
 
-Change the respawn rate to 2 days (for certain resources like ores and flowers with a confirmed respawn rate, this will be done automatically.) You can optionally add a description to the task.
+Change the respawn rate to 2 days (for certain resources like ores and flowers with a known respawn rate, this will be done automatically.) You can optionally add a description to the task.
 
-![image](https://user-images.githubusercontent.com/27663662/97102669-880ba900-16fb-11eb-956f-afb334bf90b5.png)
+![image](https://user-images.githubusercontent.com/27663662/107100612-09311b00-6869-11eb-9165-3d849f384f00.png)
 
 Click "Create" to finalize the marker and create the task.
 
-![image](https://user-images.githubusercontent.com/27663662/97102677-a5d90e00-16fb-11eb-9d4c-e28f70838b9c.png)
+![image](https://user-images.githubusercontent.com/27663662/107100639-1c43eb00-6869-11eb-9a91-bf95e370d1c5.png)
 
 After playing the game and having mined those White Iron Chunks, you can mark the task as done. The task will then disappear from the list.
 
-![image](https://user-images.githubusercontent.com/27663662/97102711-e59ff580-16fb-11eb-9951-ccf4b8a549b0.png)
+![image](https://user-images.githubusercontent.com/27663662/107100690-439ab800-6869-11eb-8f77-3627b32b9370.png)
 
 In 2 days, you will be reminded about this task again.
 
-![image](https://user-images.githubusercontent.com/27663662/97102731-07997800-16fc-11eb-8489-8cef02e88b4c.png)
+![image](https://user-images.githubusercontent.com/27663662/107100737-5c0ad280-6869-11eb-8850-caa6819bd430.png)
 
 There are no limits to the number of tasks you can create. However, it is advisable to have less then 100 for optimal website performance and your mental health.
+
+# Other features
+
+It is possible to highlight important tasks by clicking on their icon on the task list.
+
+![image](https://user-images.githubusercontent.com/27663662/107101071-3e8a3880-686a-11eb-94c6-a3fedd4b09e7.png)
+
+You can also search for tasks by their name or description by clicking on the search icon.
+
+![image](https://user-images.githubusercontent.com/27663662/107100908-cc195880-6869-11eb-862a-0b42f3146c67.png)
+
+If you have many tasks and the task list takes up too much space on the screen, you can enable compact mode in Customize.
+
+![image](https://user-images.githubusercontent.com/27663662/107100945-e8b59080-6869-11eb-8ac6-3de8d9b35548.png)
+
+![image](https://user-images.githubusercontent.com/27663662/107101008-18649880-686a-11eb-9977-8946ad1c36a6.png)
