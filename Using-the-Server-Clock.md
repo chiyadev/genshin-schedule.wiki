@@ -9,12 +9,12 @@ Genshin server timezones:
 
 The clock looks like this.
 
-![image](https://user-images.githubusercontent.com/27663662/97102916-82af5e00-16fd-11eb-80e4-8ab3df2dd5f0.png)
+![image](https://user-images.githubusercontent.com/27663662/107099876-f1f12e00-6866-11eb-9e96-6cd75fcb1103.png)
 
 To switch to other servers, click on the server name.
 
-![image](https://user-images.githubusercontent.com/27663662/97102935-9955b500-16fd-11eb-8b38-6dbe18f31ab0.png)
+![image](https://user-images.githubusercontent.com/27663662/107099922-0cc3a280-6867-11eb-97fa-07981c6f42d6.png)
 
 To show the schedule for yesterday or tomorrow, click on the respective arrows.
 
-![image](https://user-images.githubusercontent.com/27663662/97102967-d15cf800-16fd-11eb-9ee8-d5149fe689aa.png)
+![image](https://user-images.githubusercontent.com/27663662/107099971-2c5acb00-6867-11eb-9e3c-312c4df39ad2.png)
