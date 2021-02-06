@@ -8,11 +8,11 @@ This will reveal a list of characters, weapons and artifacts. Assuming you need 
 
 ![image](https://user-images.githubusercontent.com/27663662/107101258-d9831280-686a-11eb-96d3-75fd11a2936f.png)
 
-Then check "Show on schedule" in order to add it to the domain view.
+Then check "Show on schedule" in order to add her talent material to the domain view.
 
 ![image](https://user-images.githubusercontent.com/27663662/107101311-033c3980-686b-11eb-816a-9ea241319bdd.png)
 
-Talent material domain for Barbara, "Forsaken Rift", will now appear in the domain view on **Sundays**, **Mondays** and **Thursdays**.
+Talent domain for Barbara, "Forsaken Rift", will now appear in the domain view on **Sundays**, **Mondays** and **Thursdays**.
 
 ![image](https://user-images.githubusercontent.com/27663662/107101340-1949fa00-686b-11eb-8708-76576ea43f19.png)
 
