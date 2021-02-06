@@ -12,13 +12,13 @@ The calculator will extrapolate and estimate how much resin will be available af
 
 ![image](https://user-images.githubusercontent.com/27663662/107101714-5367cb80-686c-11eb-8dfb-fd37d162c9c4.png)
 
-Later if you open the website again, e.g. 8 hours, the calculator will have updated the resin count.
+Later if you open the website again, e.g. in 8 hours, the calculator will have updated the resin count.
 
 ![image](https://user-images.githubusercontent.com/27663662/107101740-6f6b6d00-686c-11eb-9ac7-71e2e2ee1912.png)
 
 # Other features
 
-When you hover the cursor over the calculator, subtraction buttons will appear which can be used to subtract values without losing time accuracy.
+When you hover the cursor over the calculator, subtraction buttons will appear which can be used to subtract values quickly without losing time accuracy.
 
 ![image](https://user-images.githubusercontent.com/27663662/107101796-95910d00-686c-11eb-86c0-26884aeee719.png)
 
