@@ -1,5 +1,14 @@
 **Task Scheduler** tracks open world resources and indicates when they can be collected again. This is useful for farming materials efficiently and in a timely manner, because you can avoid visiting places for resources that have not respawned yet (every open world resource in Genshin have their own respawn timer and varying respawn rate.)
 
+---
+
+> **NOTICE**:
+> Genshin Schedule uses map data provided by the [Teyvat.moe](https://github.com/Teyvat-Moe/Teyvat.moe) project which has unfortunately been shut down on 02 August 2021. As such, the map used by the task scheduler is very outdated and does not display new locations introduced in versions 2.0 and later.
+>
+> *Genshin Schedule is looking for a new Genshin map provider. If you are aware of such a provider, please let us know in [issues](https://github.com/chiyadev/genshin-schedule/issues).*
+
+---
+
 Initially, the scheduler will be empty. As this is not a typical "Interactive World Map", the map will not display things like teleports, chests, oculi etc.
 
 ![image](https://user-images.githubusercontent.com/27663662/107100490-9cb61c00-6868-11eb-9a07-1f1bcf0746ae.png)
